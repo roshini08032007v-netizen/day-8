@@ -1,0 +1,31 @@
+# Attack-Related Content vs Study Material Classification
+
+## Objective
+To identify attack-related statements and differentiate them from educational cybersecurity study material.
+
+## Classification Categories
+
+### RED – Attack-Related Content
+Statements describing malicious activities such as unauthorized access, data theft, malware deployment and attempts to compromise systems.
+
+### GREEN – Study Material
+Statements explaining cybersecurity concepts, definitions, protection methods and authorized security practices.
+
+### AMBER – Needs Review
+Statements that require additional context to determine whether the activity is authorized or harmful.
+
+## Sample Classification
+
+| No. | Statement | Category | Reason |
+|---|---|---|---|
+| 1 | Cybersecurity protects computer systems. | Green | Educational definition |
+| 2 | Someone accesses an account without permission. | Red | Unauthorized access |
+| 3 | Encryption protects confidential data. | Green | Security concept |
+| 4 | Confidential data is stolen. | Red | Data theft |
+| 5 | A firewall filters network traffic. | Green | Educational concept |
+| 6 | Security testing is conducted with permission. | Green | Authorized testing |
+| 7 | An unknown person attempts to compromise a network. | Red | Malicious activity |
+| 8 | A vulnerability is a weakness in a system. | Green | Educational definition |
+
+## Conclusion
+This classification helps distinguish harmful cyber activities from educational cybersecurity information. It encourages responsible learning and safe handling of technical information.
